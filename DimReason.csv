@@ -1,0 +1,20 @@
+reason,reason_id
+Not Delayed,1
+1 - Closest Ambulance From Emergency Location Was Busy Ambulance Provided To Other Nearest Key Point,2
+6 - Emergency Delayed Because Of Traffic Jam/Roadblock (Area & Time Mentioned In Ec Form),3
+21 - Other Reasons (Mention Reason In Ec Form),4
+5 - Emergency Delayed Because Of Handing & Taking Over Of Ambulance At Station,5
+2 - Long Distance From Nearest Key Point To Emergency Location,6
+22 - Ambulance Crew Was Offering Namaz,7
+4 - Confusion In Address (Emergency Location) By Ambulance Crew,8
+8 - Lack Of Area Knowledge By Ambulance Crew,9
+"20 - All Ambulances Of Nearest Station Was Busy, Ambulance Was Provided From Another Immediate Station/Key Point",10
+24 - Ambulance Respond Late For Emergency (Reason Mentioned In Ec Form),11
+16 - Emergency Was Delay Due To Bumpy Road,12
+15 - Emergency Was Delay Due To Requirement Of Special Equipment’S,13
+3 - Lack Of Area Knowledge/Confusion In Address By Emergency Medical Dispatcher,14
+25 - Bad Law & Order Situation,15
+11 - Late Form Dispatched From Emergency Medical Dispatcher Side,16
+19 - Wireless Was Busy (Reason Mentioned In Ec Form),17
+26 - Dispatched Ambulance Deal Another Emergency On The Way,18
+7 - Confusion In Address (Emergency Location) From Attendant Side,19
